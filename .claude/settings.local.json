@@ -24,7 +24,9 @@
       "Bash(echo:*)",
       "Bash(git config:*)",
       "Bash(powershell.exe:*)",
-      "Bash(MSYS_NO_PATHCONV=1 powershell.exe:*)"
+      "Bash(MSYS_NO_PATHCONV=1 powershell.exe:*)",
+      "Bash(git push:*)",
+      "Bash(GIT_COMMITTER_DATE=\"yesterday\" GIT_AUTHOR_DATE=\"yesterday\" git commit:*)"
     ]
   }
 }
