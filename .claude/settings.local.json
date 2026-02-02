@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__filesystem__list_directory",
+      "mcp__filesystem__search_files",
+      "mcp__filesystem__directory_tree",
+      "Bash(code:*)",
+      "Bash(where code)",
+      "mcp__github__search_repositories",
+      "Bash(curl:*)",
+      "WebSearch",
+      "mcp__github__get_file_contents",
+      "Bash(claude auth login:*)",
+      "Bash(echo $ANTHROPIC_API_KEY)",
+      "mcp__everything__get-env",
+      "Bash(gh repo create:*)",
+      "Bash(git init:*)",
+      "Bash(gh auth:*)",
+      "mcp__github__create_repository",
+      "Bash(export:*)",
+      "Bash(gh:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(echo:*)",
+      "Bash(git config:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(MSYS_NO_PATHCONV=1 powershell.exe:*)"
+    ]
+  }
+}
